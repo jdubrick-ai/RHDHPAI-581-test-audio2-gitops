@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: RHDHPAI-581-test-audio2-gitops-repository
+spec:
+  url: https://github.com/jdubrick-ai/RHDHPAI-581-test-audio2-gitops
